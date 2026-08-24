@@ -1,49 +1,56 @@
-# Olá, sou o Mateus 👋
+# Olá, sou o Mateus! 
 
-### 🎓 Estudante de Análise e Desenvolvimento de Sistemas
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e iniciando minha trajetória na área de tecnologia.
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e estou no início da minha trajetória na área de tecnologia.
+## 🚀 Sobre mim
 
-Este GitHub é um espaço para registrar meus estudos, acompanhar minha evolução e, futuramente, compartilhar projetos desenvolvidos durante minha formação.
+Estou começando meus estudos em programação e desenvolvimento de software. Tenho interesse em **Desenvolvimento Full Stack** e busco evoluir meus conhecimentos por meio de estudos, exercícios e projetos práticos.
 
----
+Meu objetivo é construir uma base sólida em programação e, ao longo da minha formação, desenvolver as habilidades necessárias para atuar profissionalmente na área de desenvolvimento de software.
 
-### 💻 Sobre mim
+## 💻 Tecnologias em estudo
 
-* Estudante de **Análise e Desenvolvimento de Sistemas**
-* Iniciando meus estudos em **programação e desenvolvimento de software**
-* Construindo minha base em **lógica de programação**
-* Tenho interesse em **Desenvolvimento Full Stack**
-* Buscando aprender, praticar e evoluir profissionalmente
-* Em preparação para minha primeira oportunidade na área de tecnologia
+Atualmente, estou estudando:
 
----
+* HTML
+* CSS
+* JavaScript
+* Git e GitHub
+* Lógica de Programação
+* Node.js
+* PostgreSQL
 
-### 📚 O que estou estudando
+## 🎯 Interesses de desenvolvimento
 
-* **HTML e CSS**
-* **JavaScript**
-* **Lógica de Programação**
-* **Git e GitHub**
-* **Node.js**
-* **PostgreSQL**
+Tenho interesse principalmente em:
 
-Meu foco neste momento é construir uma boa base e evoluir gradualmente por meio dos estudos e da prática.
+* Desenvolvimento Web
+* Desenvolvimento Full Stack
+* Back-end
+* Bancos de dados
+* Desenvolvimento de software
+* Aprendizado de novas tecnologias
 
----
+## 📚 Objetivos
 
-### 🚀 Minha jornada
+* Aprimorar meus conhecimentos em programação;
+* Desenvolver projetos práticos;
+* Aprender novas tecnologias gradualmente;
+* Construir meu portfólio;
+* Evoluir profissionalmente na área de tecnologia.
 
-Este perfil representa o início da minha jornada na tecnologia.
+## 📂 Projetos
 
-Pretendo utilizar o GitHub para acompanhar meu aprendizado e, conforme avançar nos estudos, compartilhar meus projetos e experiências.
+Este GitHub será utilizado para registrar minha evolução durante o curso de **Análise e Desenvolvimento de Sistemas**.
 
----
+Conforme eu desenvolver novos projetos acadêmicos e pessoais, eles serão adicionados ao meu portfólio.
 
-### 📫 Contato
+## 🔗 Contato
 
-* **LinkedIn:** [Mateus Ruas](https://www.linkedin.com/in/mateus-ruas-6698b742b/)
-* **GitHub:** [mateusz98tt-bot](https://github.com/MateusTec1)
+* **LinkedIn:** Mateus Ruas
+* **GitHub:** [mateustec1](https://github.com/mateustec1)
 * **E-mail:** [mateusz32@outlook.com](mailto:mateusz32@outlook.com)
 
-Obrigado pela visita!
+---
+
+⭐ Obrigado pela visita ao meu perfil!
